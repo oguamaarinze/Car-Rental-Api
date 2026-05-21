@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2022,
+    "pricePerDay": 15000,
+    "category": "Sedan",
+    "available": true,
+    "rating": 4.7,
+    "plateNumber": "LAG-001-AA",
+    "description": "Comfortable and fuel efficient sedan"
+  },
+  {
+    "id": 3,
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2021,
+    "pricePerDay": 12000,
+    "category": "Sedan",
+    "available": true,
+    "rating": 4.5,
+    "plateNumber": "KAN-003-CC",
+    "description": "Reliable and affordable compact car"
+  },
+  {
+    "id": 4,
+    "brand": "Ford",
+    "model": "Ranger",
+    "year": 2022,
+    "pricePerDay": 35000,
+    "category": "Pickup",
+    "available": true,
+    "rating": 4.6,
+    "plateNumber": "PHC-004-DD",
+    "description": "Rugged pickup truck for any terrain"
+  },
+  {
+    "id": 5,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2023,
+    "pricePerDay": 100000,
+    "category": "SUV",
+    "available": false,
+    "rating": 5,
+    "plateNumber": "LAG-005-EE",
+    "description": "Top of the line BMW luxury SUV"
+  },
+  {
+    "id": 6,
+    "brand": "Lexus",
+    "model": "RX 350",
+    "year": 2023,
+    "pricePerDay": 60000,
+    "category": "SUV",
+    "available": true,
+    "rating": 0,
+    "plateNumber": "LAG-999-ZZ",
+    "description": "Premium Lexus SUV"
+  }
+]

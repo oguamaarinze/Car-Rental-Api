@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "arinze",
+    "email": "arinze@abuad.edu.ng",
+    "password": "1234",
+    "phone": "08012345678",
+    "driversLicense": "DL-12345-NG"
+  },
+  {
+    "id": 2,
+    "name": "Chukwudi Okafor",
+    "email": "chukwudi@gmail.com",
+    "password": "1234",
+    "phone": "08077777777",
+    "driversLicense": "DL-99999-NG"
+  }
+]
